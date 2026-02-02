@@ -1,0 +1,4 @@
+
+int rectte(int legumes, int sauce){
+    return legumes+sauce; 
+}
