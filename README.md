@@ -23,13 +23,19 @@ git config  user.name "Votre Nom"
 ```
 ## Explication
 
-2)Premiére recette 
+#### 2)Premiére recette 
 -J'observe que le fichier poutine.txt est en rouge et que c'était un fichier non suivi et que pour cela soit suivit je dois faire **add** , et on me demande de faire un add
 
 - Pour faire ce commit, j'ai utilisé un feat car j'ai ajouté une nouvelle fonctionnalité de **faireUnePoutine**
 
-Etape 5:
+
+### Etape 5:  : Oups, une erreur!
 Avant de faire le commit: git commit -m "feat:Changer le temps de préparation"
 
 Fais ton commit: git commit -m "fix: Corriger le temps de préparation"
 
+
+### Étape 6 : Organisation
+Ajoute et commit ce nouveau fichier: git commit -m "feat: Ajout de la recette"
+
+### Étape 7 : Voyage dans le temps
