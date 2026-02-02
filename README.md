@@ -39,3 +39,5 @@ Fais ton commit: git commit -m "fix: Corriger le temps de préparation"
 Ajoute et commit ce nouveau fichier: git commit -m "feat: Ajout de la recette"
 
 ### Étape 7 : Voyage dans le temps
+
+Je pense donc je suis présent, c'est pour cela
