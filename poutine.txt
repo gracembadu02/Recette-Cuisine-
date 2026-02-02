@@ -2,7 +2,7 @@
 const int tempsPreparation=0;
 int faireUNePoutine(int frittes, int viandes, int sauce, int fromage){
 
-    if(tempsPreparation >= 300){
+    if(tempsPreparation >= 30){
     int recette = frittes * viandes * sauce * fromage;
     return recette;
     }
