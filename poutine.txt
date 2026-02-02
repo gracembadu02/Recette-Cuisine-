@@ -1,0 +1,7 @@
+
+int faireUNePoutine(int frittes, int viandes, int sauce, int fromage){
+
+    int recette = frittes * viandes * sauce * fromage;
+    return recette;
+}
+
