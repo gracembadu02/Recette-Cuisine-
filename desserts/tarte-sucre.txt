@@ -1,0 +1,4 @@
+
+int faireUneTarte(int sucre, int farine){
+    return sucre + farine;
+}

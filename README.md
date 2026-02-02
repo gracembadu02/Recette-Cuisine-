@@ -27,3 +27,9 @@ git config  user.name "Votre Nom"
 -J'observe que le fichier poutine.txt est en rouge et que c'était un fichier non suivi et que pour cela soit suivit je dois faire **add** , et on me demande de faire un add
 
 - Pour faire ce commit, j'ai utilisé un feat car j'ai ajouté une nouvelle fonctionnalité de **faireUnePoutine**
+
+Etape 5:
+Avant de faire le commit: git commit -m "feat:Changer le temps de préparation"
+
+Fais ton commit: git commit -m "fix: Corriger le temps de préparation"
+
